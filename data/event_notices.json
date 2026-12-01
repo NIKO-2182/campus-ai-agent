@@ -1,0 +1,62 @@
+[
+  {
+    "id": "evt-001",
+    "title": "GDG on Campus: Zero-to-Hero LangChain & RAG Workshop",
+    "category": "workshop",
+    "tags": ["gdg", "ai", "langchain", "rag", "python"],
+    "date": "2026-12-05",
+    "time": "10:00 AM - 04:00 PM",
+    "venue": "Innovation Auditorium, Block C",
+    "organizer": "Google Developer Groups (GDG) on Campus",
+    "registration_required": true,
+    "description": "Hands-on full-day bootcamp covering vector embeddings with ChromaDB, Naive RAG with source citations, and tool-using LangChain agents powered by Gemini 2.5 Flash. Bring a laptop with Python 3.11+ installed."
+  },
+  {
+    "id": "evt-002",
+    "title": "HackCampus 2026: 24-Hour AI & Sustainability Hackathon",
+    "category": "hackathon",
+    "tags": ["hackathon", "ai", "sustainability", "coding", "prizes"],
+    "date": "2026-12-12",
+    "time": "09:00 AM (Dec 12) - 09:00 AM (Dec 13)",
+    "venue": "Central Makerspace & Atrium",
+    "organizer": "ACM Student Chapter & Innovation Cell",
+    "registration_required": true,
+    "description": "Teams of 2 to 4 students build working prototypes solving campus sustainability, smart mobility, or student productivity challenges. Overnight hostel late-entry passes are automatically issued to registered participants. Total prize pool: INR 1,50,000."
+  },
+  {
+    "id": "evt-003",
+    "title": "Open Source Friday: First PR & Git Internals Meetup",
+    "category": "club_meetup",
+    "tags": ["open-source", "git", "club", "gdg", "beginners"],
+    "date": "2026-12-18",
+    "time": "05:00 PM - 06:45 PM",
+    "venue": "Seminar Hall 204, Block A",
+    "organizer": "FOSS & GDG Tech Club",
+    "registration_required": false,
+    "description": "Beginner-friendly evening session on branching, rebasing, writing clean commit messages, and submitting your first pull request to campus open-source repositories."
+  },
+  {
+    "id": "evt-004",
+    "title": "Cloud Study Jams: Deploying GenAI Apps on Cloud Run",
+    "category": "workshop",
+    "tags": ["cloud", "gcp", "docker", "gdg", "deployment"],
+    "date": "2026-12-20",
+    "time": "02:00 PM - 05:00 PM",
+    "venue": "CS Lab 3, Block B",
+    "organizer": "GDG on Campus Cloud Team",
+    "registration_required": true,
+    "description": "Containerize your Streamlit + LangChain assistant with Docker and deploy it securely to Google Cloud Run with environment secret management."
+  },
+  {
+    "id": "evt-005",
+    "title": "Winter Tech Demo Day & Project Showcase",
+    "category": "showcase",
+    "tags": ["demo", "projects", "club", "networking", "ai"],
+    "date": "2026-12-26",
+    "time": "03:00 PM - 06:00 PM",
+    "venue": "Main Seminar Complex",
+    "organizer": "Student Technical Council",
+    "registration_required": false,
+    "description": "Final project showcase where student club teams present their semester builds to faculty mentors and alumni engineers. Snacks and networking follow the demos."
+  }
+]
